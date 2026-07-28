@@ -1,0 +1,6 @@
+{
+  "name": "Alertas Ríos HN",
+  "description": "Sistema de Alertas Tempranas de Crecidas de Ríos en Honduras (CENAOS/SAMHN) con monitoreo hidrometeorológico y alertas SMS anti-spam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
